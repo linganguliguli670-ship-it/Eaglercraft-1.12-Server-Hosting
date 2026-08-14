@@ -1,0 +1,275 @@
+[13:21:49] [Server thread/INFO]: Starting minecraft server version 1.12.2
+[13:21:49] [Server thread/INFO]: Loading properties
+[13:21:49] [Server thread/INFO]: Default game type: SURVIVAL
+[13:21:49] [Server thread/INFO]: This server is running Paper version git-Paper-1620 (MC: 1.12.2) (Implementing API version 1.12.2-R0.1-SNAPSHOT)
+[13:21:49] [Server thread/INFO]: Debug logging is disabled
+[13:21:49] [Server thread/INFO]: Server Ping Player Sample Count: 12
+[13:21:49] [Server thread/INFO]: Using 4 threads for Netty based IO
+[13:21:49] [Server thread/INFO]: Generating keypair
+[13:21:49] [Server thread/INFO]: Starting Minecraft server on *:25565
+[13:21:49] [Server thread/INFO]: Using epoll channel type
+[13:21:49] [Server thread/INFO]: Server permissions file permissions.yml is empty, ignoring it
+[13:21:49] [Server thread/WARN]: **** SERVER IS RUNNING IN OFFLINE/INSECURE MODE!
+[13:21:49] [Server thread/WARN]: The server will make no attempt to authenticate usernames. Beware.
+[13:21:49] [Server thread/WARN]: While this makes the game possible to play without internet access, it also opens up the ability for hackers to connect with any username they choose.
+[13:21:49] [Server thread/WARN]: To change this, set "online-mode" to "true" in the server.properties file.
+[13:21:49] [Server thread/INFO]: **** Beginning UUID conversion, this may take A LONG time ****
+[13:21:49] [Server thread/INFO]: Preparing level "world"
+[13:21:49] [Server thread/INFO]: -------- World Settings For [world] --------
+[13:21:49] [Server thread/INFO]: Cactus Growth Modifier: 100%
+[13:21:49] [Server thread/INFO]: Cane Growth Modifier: 100%
+[13:21:49] [Server thread/INFO]: Melon Growth Modifier: 100%
+[13:21:49] [Server thread/INFO]: Mushroom Growth Modifier: 100%
+[13:21:49] [Server thread/INFO]: Pumpkin Growth Modifier: 100%
+[13:21:49] [Server thread/INFO]: Sapling Growth Modifier: 100%
+[13:21:49] [Server thread/INFO]: Wheat Growth Modifier: 100%
+[13:21:49] [Server thread/INFO]: NetherWart Growth Modifier: 100%
+[13:21:49] [Server thread/INFO]: Vine Growth Modifier: 100%
+[13:21:49] [Server thread/INFO]: Cocoa Growth Modifier: 100%
+[13:21:49] [Server thread/INFO]: Entity Activation Range: An 32 / Mo 32 / Mi 16 / Tiv true
+[13:21:49] [Server thread/INFO]: Entity Tracking Range: Pl 48 / An 48 / Mo 48 / Mi 32 / Other 64
+[13:21:49] [Server thread/INFO]: Mob Spawn Range: 4
+[13:21:49] [Server thread/INFO]: Hopper Transfer: 8 Hopper Check: 1 Hopper Amount: 1
+[13:21:49] [Server thread/INFO]: Random Lighting Updates: false
+[13:21:49] [Server thread/INFO]: Structure Info Saving: true
+[13:21:49] [Server thread/INFO]: Custom Map Seeds:  Village: 10387312 Feature: 14357617 Monument: 10387313 Slime: 987234911
+[13:21:49] [Server thread/INFO]: Max TNT Explosions: 100
+[13:21:49] [Server thread/INFO]: Tile Max Tick Time: 50ms Entity max Tick Time: 50ms
+[13:21:49] [Server thread/INFO]: View Distance: 5
+[13:21:49] [Server thread/INFO]: Item Despawn Rate: 6000
+[13:21:49] [Server thread/INFO]: Item Merge Radius: 2.5
+[13:21:49] [Server thread/INFO]: Arrow Despawn Rate: 1200
+[13:21:49] [Server thread/INFO]: Allow Zombie Pigmen to spawn from portal blocks: true
+[13:21:49] [Server thread/INFO]: Experience Merge Radius: 3.0
+[13:21:49] [Server thread/INFO]: Zombie Aggressive Towards Villager: true
+[13:21:49] [Server thread/INFO]: Nerfing mobs spawned from spawners: false
+[13:21:50] [Server thread/INFO]: -------- World Settings For [world_nether] --------
+[13:21:50] [Server thread/INFO]: Cactus Growth Modifier: 100%
+[13:21:50] [Server thread/INFO]: Cane Growth Modifier: 100%
+[13:21:50] [Server thread/INFO]: Melon Growth Modifier: 100%
+[13:21:50] [Server thread/INFO]: Mushroom Growth Modifier: 100%
+[13:21:50] [Server thread/INFO]: Pumpkin Growth Modifier: 100%
+[13:21:50] [Server thread/INFO]: Sapling Growth Modifier: 100%
+[13:21:50] [Server thread/INFO]: Wheat Growth Modifier: 100%
+[13:21:50] [Server thread/INFO]: NetherWart Growth Modifier: 100%
+[13:21:50] [Server thread/INFO]: Vine Growth Modifier: 100%
+[13:21:50] [Server thread/INFO]: Cocoa Growth Modifier: 100%
+[13:21:50] [Server thread/INFO]: Entity Activation Range: An 32 / Mo 32 / Mi 16 / Tiv true
+[13:21:50] [Server thread/INFO]: Entity Tracking Range: Pl 48 / An 48 / Mo 48 / Mi 32 / Other 64
+[13:21:50] [Server thread/INFO]: Mob Spawn Range: 4
+[13:21:50] [Server thread/INFO]: Hopper Transfer: 8 Hopper Check: 1 Hopper Amount: 1
+[13:21:50] [Server thread/INFO]: Random Lighting Updates: false
+[13:21:50] [Server thread/INFO]: Structure Info Saving: true
+[13:21:50] [Server thread/INFO]: Custom Map Seeds:  Village: 10387312 Feature: 14357617 Monument: 10387313 Slime: 987234911
+[13:21:50] [Server thread/INFO]: Max TNT Explosions: 100
+[13:21:50] [Server thread/INFO]: Tile Max Tick Time: 50ms Entity max Tick Time: 50ms
+[13:21:50] [Server thread/INFO]: View Distance: 5
+[13:21:50] [Server thread/INFO]: Item Despawn Rate: 6000
+[13:21:50] [Server thread/INFO]: Item Merge Radius: 2.5
+[13:21:50] [Server thread/INFO]: Arrow Despawn Rate: 1200
+[13:21:50] [Server thread/INFO]: Allow Zombie Pigmen to spawn from portal blocks: true
+[13:21:50] [Server thread/INFO]: Experience Merge Radius: 3.0
+[13:21:50] [Server thread/INFO]: Zombie Aggressive Towards Villager: true
+[13:21:50] [Server thread/INFO]: Nerfing mobs spawned from spawners: false
+[13:21:50] [Server thread/INFO]: -------- World Settings For [world_the_end] --------
+[13:21:50] [Server thread/INFO]: Cactus Growth Modifier: 100%
+[13:21:50] [Server thread/INFO]: Cane Growth Modifier: 100%
+[13:21:50] [Server thread/INFO]: Melon Growth Modifier: 100%
+[13:21:50] [Server thread/INFO]: Mushroom Growth Modifier: 100%
+[13:21:50] [Server thread/INFO]: Pumpkin Growth Modifier: 100%
+[13:21:50] [Server thread/INFO]: Sapling Growth Modifier: 100%
+[13:21:50] [Server thread/INFO]: Wheat Growth Modifier: 100%
+[13:21:50] [Server thread/INFO]: NetherWart Growth Modifier: 100%
+[13:21:50] [Server thread/INFO]: Vine Growth Modifier: 100%
+[13:21:50] [Server thread/INFO]: Cocoa Growth Modifier: 100%
+[13:21:50] [Server thread/INFO]: Entity Activation Range: An 32 / Mo 32 / Mi 16 / Tiv true
+[13:21:50] [Server thread/INFO]: Entity Tracking Range: Pl 48 / An 48 / Mo 48 / Mi 32 / Other 64
+[13:21:50] [Server thread/INFO]: Mob Spawn Range: 4
+[13:21:50] [Server thread/INFO]: Hopper Transfer: 8 Hopper Check: 1 Hopper Amount: 1
+[13:21:50] [Server thread/INFO]: Random Lighting Updates: false
+[13:21:50] [Server thread/INFO]: Structure Info Saving: true
+[13:21:50] [Server thread/INFO]: Custom Map Seeds:  Village: 10387312 Feature: 14357617 Monument: 10387313 Slime: 987234911
+[13:21:50] [Server thread/INFO]: Max TNT Explosions: 100
+[13:21:50] [Server thread/INFO]: Tile Max Tick Time: 50ms Entity max Tick Time: 50ms
+[13:21:50] [Server thread/INFO]: View Distance: 5
+[13:21:50] [Server thread/INFO]: Item Despawn Rate: 6000
+[13:21:50] [Server thread/INFO]: Item Merge Radius: 2.5
+[13:21:50] [Server thread/INFO]: Arrow Despawn Rate: 1200
+[13:21:50] [Server thread/INFO]: Allow Zombie Pigmen to spawn from portal blocks: true
+[13:21:50] [Server thread/INFO]: Experience Merge Radius: 3.0
+[13:21:50] [Server thread/INFO]: Zombie Aggressive Towards Villager: true
+[13:21:50] [Server thread/INFO]: Nerfing mobs spawned from spawners: false
+[13:21:50] [Server thread/INFO]: Preparing start region for level 0 (Seed: -3155853137172557899)
+[13:21:51] [Server thread/INFO]: Preparing start region for level 1 (Seed: -3155853137172557899)
+[13:21:51] [Server thread/INFO]: Preparing start region for level 2 (Seed: -3155853137172557899)
+[13:21:51] [Server thread/INFO]: Done (1.990s)! For help, type "help" or "?"
+[13:21:51] [Server thread/INFO]: Timings Reset
+[13:22:11] [User Authenticator #1/INFO]: UUID of player YiggyDIH67 is 4daf691e-d732-3d45-954a-ab31b15eaed4
+[13:22:12] [Server thread/INFO]: YiggyDIH67[/0:0:0:0:0:0:0:1%0:57486] logged in with entity id 1 at ([world]243.77483838505185, 116.80269761453157, -784.3924442038798)
+[13:25:13] [Server thread/INFO]: YiggyDIH67 lost connection: Timed out
+[13:25:13] [Server thread/INFO]: YiggyDIH67 left the game
+[13:29:26] [User Authenticator #2/INFO]: UUID of player YiggyDIH67 is 4daf691e-d732-3d45-954a-ab31b15eaed4
+[13:29:27] [Server thread/INFO]: YiggyDIH67[/0:0:0:0:0:0:0:1%0:49728] logged in with entity id 676 at ([world]209.77692408703163, 116.80269761453157, -800.4549091602245)
+[13:38:24] [Server thread/INFO]: YiggyDIH67 lost connection: Disconnected
+[13:38:24] [Server thread/INFO]: YiggyDIH67 left the game
+[13:57:50] [Server thread/INFO]: [Server] hello
+[13:57:54] [User Authenticator #3/INFO]: UUID of player YiggyDIH67 is 4daf691e-d732-3d45-954a-ab31b15eaed4
+[13:57:55] [Server thread/INFO]: YiggyDIH67[/0:0:0:0:0:0:0:1%0:37912] logged in with entity id 1467 at ([world]215.40302860223477, 60.0, -641.8650601370549)
+[13:58:05] [User Authenticator #3/INFO]: UUID of player Phil47 is 9e01a7ad-9dc7-3957-b7af-531f36cd6337
+[13:58:05] [Server thread/INFO]: Phil47[/0:0:0:0:0:0:0:1%0:59932] logged in with entity id 1479 at ([world]248.30000001192096, 65.53667771239604, -785.6999999880791)
+[13:58:11] [Server thread/INFO]: Phil47 fell out of the world
+[13:58:14] [Async Chat Thread - #0/INFO]: <YiggyDIH67> yoooo
+[13:58:18] [Async Chat Thread - #0/INFO]: <YiggyDIH67> wassup
+[13:58:20] [Async Chat Thread - #0/INFO]: <Phil47> hii
+[13:58:27] [Async Chat Thread - #0/INFO]: <Phil47> just ifnsh practice paper 1
+[13:58:32] [Server thread/INFO]: Phil47 issued server command: /gamemode creative
+[13:58:32] [Server thread/INFO]: [Phil47: Set own game mode to Creative Mode]
+[13:58:33] [Async Chat Thread - #0/INFO]: <YiggyDIH67> why you join right after I join
+[13:58:38] [Async Chat Thread - #0/INFO]: <Phil47> idk
+[13:58:39] [Async Chat Thread - #0/INFO]: <YiggyDIH67> Im doing prac paper
+[13:58:43] [Server thread/INFO]: Phil47 issued server command: /tp yiggydih67
+[13:58:43] [Server thread/INFO]: [Phil47: Teleported Phil47 to YiggyDIH67]
+[13:58:46] [Server thread/INFO]: Phil47 issued server command: /oh
+[13:58:55] [Async Chat Thread - #0/INFO]: <Phil47> bro
+[13:58:56] [Async Chat Thread - #0/INFO]: <YiggyDIH67> dont go into nats basement
+[13:58:59] [Async Chat Thread - #0/INFO]: <YiggyDIH67> yea
+[13:59:03] [Async Chat Thread - #0/INFO]: <Phil47> how did u guys built mrt so fast
+[13:59:05] [Async Chat Thread - #0/INFO]: <Phil47> why
+[13:59:14] [Async Chat Thread - #0/INFO]: <Phil47> why dont go nats basement
+[13:59:18] [Async Chat Thread - #0/INFO]: <YiggyDIH67> uh
+[13:59:21] [Async Chat Thread - #0/INFO]: <YiggyDIH67> just dont go
+[13:59:25] [Async Chat Thread - #0/INFO]: <Phil47> where is it
+[13:59:28] [Async Chat Thread - #0/INFO]: <YiggyDIH67> got stuff
+[13:59:33] [Async Chat Thread - #0/INFO]: <Phil47> wait do all of you have a house
+[13:59:34] [Async Chat Thread - #0/INFO]: <YiggyDIH67> you dont need to know
+[13:59:37] [Server thread/INFO]: Phil47 issued server command: /tp yiggydih67
+[13:59:37] [Server thread/INFO]: [Phil47: Teleported Phil47 to YiggyDIH67]
+[13:59:37] [Async Chat Thread - #0/INFO]: <YiggyDIH67> yep
+[13:59:42] [Async Chat Thread - #0/INFO]: <YiggyDIH67> eoin idk
+[13:59:44] [Async Chat Thread - #0/INFO]: <Phil47> nice
+[13:59:52] [Async Chat Thread - #0/INFO]: <Phil47> ok
+[14:00:05] [Async Chat Thread - #0/INFO]: <YiggyDIH67> also we build mrt fast cause idk
+[14:00:09] [Async Chat Thread - #0/INFO]: <Phil47> ok
+[14:00:11] [Async Chat Thread - #0/INFO]: <Phil47> nice
+[14:00:12] [Async Chat Thread - #0/INFO]: <YiggyDIH67> like we just want to make it
+[14:00:15] [Async Chat Thread - #0/INFO]: <Phil47> ahh
+[14:00:21] [Async Chat Thread - #0/INFO]: <YiggyDIH67> so that planing go smooth
+[14:00:22] [Async Chat Thread - #0/INFO]: <Phil47> is it blovk by block
+[14:00:28] [Async Chat Thread - #0/INFO]: <YiggyDIH67> huh wat
+[14:00:28] [Async Chat Thread - #0/INFO]: <Phil47> or fill/
+[14:00:38] [Server thread/INFO]: YiggyDIH67 issued server command: /tp @s Phil47
+[14:00:38] [Server thread/INFO]: [YiggyDIH67: Teleported YiggyDIH67 to Phil47]
+[14:00:44] [Async Chat Thread - #0/INFO]: <Phil47> how did u make mrt
+[14:00:46] [Async Chat Thread - #0/INFO]: <YiggyDIH67> block by block
+[14:00:49] [Async Chat Thread - #0/INFO]: <Phil47> damnn
+[14:02:01] [Async Chat Thread - #1/INFO]: <Phil47> wheres everyones house
+[14:02:04] [Async Chat Thread - #1/INFO]: <Phil47> i saw urs
+[14:02:37] [Async Chat Thread - #1/INFO]: <YiggyDIH67> uh
+[14:02:39] [Async Chat Thread - #1/INFO]: <YiggyDIH67> idk
+[14:02:42] [Async Chat Thread - #1/INFO]: <Phil47> k
+[14:02:43] [Async Chat Thread - #1/INFO]: <YiggyDIH67> mine here
+[14:02:45] [Async Chat Thread - #1/INFO]: <Phil47> o
+[14:02:47] [Async Chat Thread - #1/INFO]: <YiggyDIH67> nat there
+[14:02:51] [Async Chat Thread - #1/INFO]: <Phil47> where
+[14:02:54] [Server thread/INFO]: Phil47 issued server command: /tp yiggydih67
+[14:02:54] [Server thread/INFO]: [Phil47: Teleported Phil47 to YiggyDIH67]
+[14:02:58] [Async Chat Thread - #1/INFO]: <YiggyDIH67> dont go
+[14:03:07] [Async Chat Thread - #1/INFO]: <Phil47> the grey big ass house?
+[14:03:08] [Async Chat Thread - #1/INFO]: <YiggyDIH67> this is eoin cartle
+[14:03:12] [Async Chat Thread - #1/INFO]: <Phil47> damn
+[14:03:16] [Async Chat Thread - #1/INFO]: <YiggyDIH67> thats eoin castle
+[14:03:20] [Async Chat Thread - #1/INFO]: <Phil47> which nat
+[14:03:30] [Async Chat Thread - #1/INFO]: <Phil47> this?
+[14:03:35] [Async Chat Thread - #1/INFO]: <YiggyDIH67> mrt station here
+[14:03:36] [Async Chat Thread - #1/INFO]: <YiggyDIH67> yes
+[14:03:46] [Async Chat Thread - #1/INFO]: <Phil47> this is nat?
+[14:03:49] [Async Chat Thread - #1/INFO]: <YiggyDIH67> yep
+[14:03:53] [Async Chat Thread - #1/INFO]: <Phil47> o ok
+[14:03:58] [Async Chat Thread - #1/INFO]: <Phil47> so close to mrt
+[14:04:03] [Async Chat Thread - #1/INFO]: <YiggyDIH67> yea
+[14:05:13] [Async Chat Thread - #2/INFO]: <Phil47> does nat hate me
+[14:05:19] [Async Chat Thread - #2/INFO]: <YiggyDIH67> uh no\
+[14:05:22] [Async Chat Thread - #2/INFO]: <YiggyDIH67> idk bro
+[14:05:30] [Async Chat Thread - #2/INFO]: <Phil47> wym idk
+[14:05:39] [Async Chat Thread - #2/INFO]: <YiggyDIH67> i dont know
+[14:05:43] [Async Chat Thread - #2/INFO]: <Phil47> o ok
+[14:05:48] [Async Chat Thread - #2/INFO]: <YiggyDIH67> he's ur friend wat
+[14:05:51] [Async Chat Thread - #2/INFO]: <Phil47> yea
+[14:05:56] [Async Chat Thread - #2/INFO]: <Phil47> nice guy
+[14:06:49] [Async Chat Thread - #2/INFO]: <YiggyDIH67> aight I go afk
+[14:06:52] [Async Chat Thread - #2/INFO]: <Phil47> ok
+[14:07:01] [Async Chat Thread - #2/INFO]: <YiggyDIH67> whats ans for question 5
+[14:07:18] [Async Chat Thread - #2/INFO]: <YiggyDIH67> the distillation one
+[14:07:25] [Async Chat Thread - #2/INFO]: <Phil47> idk
+[14:07:31] [Async Chat Thread - #2/INFO]: <YiggyDIH67> fuh
+[14:07:33] [Async Chat Thread - #2/INFO]: <YiggyDIH67> ok
+[14:08:14] [Server thread/INFO]: Phil47 issued server command: /tp yiggydih67
+[14:08:14] [Server thread/INFO]: [Phil47: Teleported Phil47 to YiggyDIH67]
+[14:08:27] [Async Chat Thread - #2/INFO]: <Phil47> can u tell me where nat baasement is
+[14:09:10] [Async Chat Thread - #2/INFO]: <YiggyDIH67> uh nah
+[14:09:14] [Async Chat Thread - #2/INFO]: <Phil47> ok
+[14:09:24] [Async Chat Thread - #2/INFO]: <Phil47> whats that
+[14:09:28] [Async Chat Thread - #2/INFO]: <YiggyDIH67> light
+[14:09:31] [Server thread/INFO]: Phil47 issued server command: /\oh
+[14:09:33] [Async Chat Thread - #2/INFO]: <Phil47> o
+[14:09:34] [Async Chat Thread - #2/INFO]: <YiggyDIH67> redstone lamp
+[14:09:37] [Async Chat Thread - #2/INFO]: <Phil47> o
+[14:09:39] [Async Chat Thread - #2/INFO]: <YiggyDIH67> need power
+[14:09:51] [Async Chat Thread - #2/INFO]: <Phil47> can u tell me what is in nats basement
+[14:10:04] [Async Chat Thread - #2/INFO]: <Phil47> ugh
+[14:10:07] [Async Chat Thread - #2/INFO]: <YiggyDIH67> uh his personal stuff and between us
+[14:10:08] [Async Chat Thread - #2/INFO]: <Phil47> bye
+[14:10:10] [Async Chat Thread - #2/INFO]: <Phil47> ok
+[14:10:10] [Async Chat Thread - #2/INFO]: <YiggyDIH67> bye
+[14:10:12] [Async Chat Thread - #2/INFO]: <Phil47> byd
+[14:10:17] [Async Chat Thread - #2/INFO]: <Phil47> i going my house hehe
+[14:10:20] [Async Chat Thread - #2/INFO]: <YiggyDIH67> ok
+[14:10:46] [Server thread/INFO]: YiggyDIH67 lost connection: Disconnected
+[14:10:46] [Server thread/INFO]: YiggyDIH67 left the game
+[14:10:48] [Server thread/INFO]: Phil47 issued server command: /tp yiggydih67
+[14:10:48] [Server thread/INFO]: [Phil47: Entity 'yiggydih67' cannot be found]
+[14:11:28] [Server thread/INFO]: Phil47 issued server command: /tp 252 119 -821
+[14:11:28] [Server thread/INFO]: [Phil47: Teleported Phil47 to 252.5, 119.0, -820.5]
+[14:12:11] [User Authenticator #4/INFO]: UUID of player YiggyDIH67 is 4daf691e-d732-3d45-954a-ab31b15eaed4
+[14:12:11] [Server thread/INFO]: YiggyDIH67[/0:0:0:0:0:0:0:1%0:35460] logged in with entity id 3587 at ([world]174.63363788057467, 66.39436221292807, -578.8529703424404)
+[14:12:19] [Async Chat Thread - #3/INFO]: <Phil47> wsp
+[14:12:22] [Async Chat Thread - #3/INFO]: <YiggyDIH67> sup
+[14:12:27] [Async Chat Thread - #3/INFO]: <YiggyDIH67> going afk again
+[14:12:31] [Async Chat Thread - #3/INFO]: <Phil47> bruhh ok
+[14:24:12] [Server thread/INFO]: YiggyDIH67 lost connection: Timed out
+[14:24:12] [Server thread/INFO]: YiggyDIH67 left the game
+[14:26:10] [User Authenticator #5/INFO]: UUID of player YiggyDIH67 is 4daf691e-d732-3d45-954a-ab31b15eaed4
+[14:26:10] [Server thread/INFO]: YiggyDIH67[/0:0:0:0:0:0:0:1%0:33794] logged in with entity id 4179 at ([world]243.30000001192093, 104.0, -786.8273781916313)
+[14:26:25] [Server thread/INFO]: YiggyDIH67 lost connection: Disconnected
+[14:26:25] [Server thread/INFO]: YiggyDIH67 left the game
+[14:29:52] [Server thread/INFO]: Phil47 lost connection: Disconnected
+[14:29:52] [Server thread/INFO]: Phil47 left the game
+[14:35:01] [Server console handler/WARN]: Exception in thread "Server console handler" com.sun.jna.LastErrorException: [5] Input/output error
+[14:35:01] [Server console handler/WARN]: 	at com.sun.jna.Native.invokeVoid(Native Method)
+[14:35:01] [Server console handler/WARN]: 	at com.sun.jna.Function.invoke(Function.java:408)
+[14:35:01] [Server console handler/WARN]: 	at com.sun.jna.Function.invoke(Function.java:354)
+[14:35:01] [Server console handler/WARN]: 	at com.sun.jna.Library$Handler.invoke(Library.java:244)
+[14:35:01] [Server console handler/WARN]: 	at com.sun.proxy.$Proxy18.tcgetattr(Unknown Source)
+[14:35:01] [Server console handler/WARN]: 	at org.jline.terminal.impl.jna.linux.LinuxNativePty.doSetAttr(LinuxNativePty.java:84)
+[14:35:01] [Server console handler/WARN]: 	at org.jline.terminal.impl.AbstractPty.setAttr(AbstractPty.java:21)
+[14:35:01] [Server console handler/WARN]: 	at org.jline.terminal.impl.AbstractPosixTerminal.setAttributes(AbstractPosixTerminal.java:52)
+[14:35:01] [Server console handler/WARN]: 	at org.jline.reader.impl.LineReaderImpl.readLine(LineReaderImpl.java:628)
+[14:35:01] [Server console handler/WARN]: 	at org.jline.reader.impl.LineReaderImpl.readLine(LineReaderImpl.java:404)
+[14:35:01] [Server console handler/WARN]: 	at net.minecrell.terminalconsole.SimpleTerminalConsole.readCommands(SimpleTerminalConsole.java:157)
+[14:35:01] [Server console handler/WARN]: 	at net.minecrell.terminalconsole.SimpleTerminalConsole.start(SimpleTerminalConsole.java:140)
+[14:35:01] [Server console handler/WARN]: 	at net.minecraft.server.v1_12_R1.DedicatedServer$2.run(DedicatedServer.java:77)
+[14:35:01] [Thread-1/INFO]: Stopping server
+[14:35:01] [JLine Shutdown Hook/WARN]: [org.jline] Task failed
+com.sun.jna.LastErrorException: [5] Input/output error
+	at com.sun.jna.Native.invokeVoid(Native Method) ~[patched_1.12.2.jar:git-Paper-1620]
+	at com.sun.jna.Function.invoke(Function.java:408) ~[patched_1.12.2.jar:git-Paper-1620]
+	at com.sun.jna.Function.invoke(Function.java:354) ~[patched_1.12.2.jar:git-Paper-1620]
+	at com.sun.jna.Library$Handler.invoke(Library.java:244) ~[patched_1.12.2.jar:git-Paper-1620]
+	at com.sun.proxy.$Proxy18.tcgetattr(Unknown Source) ~[?:?]
+	at org.jline.terminal.impl.jna.linux.LinuxNativePty.doSetAttr(LinuxNativePty.java:84) ~[patched_1.12.2.jar:git-Paper-1620]
+	at org.jline.terminal.impl.AbstractPty.setAttr(AbstractPty.java:21) ~[patched_1.12.2.jar:git-Paper-1620]
+	at org.jline.terminal.impl.AbstractPosixTerminal.close(AbstractPosixTerminal.java:76) ~[patched_1.12.2.jar:git-Paper-1620]
+	at org.jline.terminal.impl.PosixSysTerminal.close(PosixSysTerminal.java:95) ~[patched_1.12.2.jar:git-Paper-1620]
+	at org.jline.utils.ShutdownHooks.runTasks(ShutdownHooks.java:55) ~[patched_1.12.2.jar:git-Paper-1620]
+	at org.jline.utils.ShutdownHooks.access$000(ShutdownHooks.java:21) ~[patched_1.12.2.jar:git-Paper-1620]
+	at org.jline.utils.ShutdownHooks$1.run(ShutdownHooks.java:36) ~[patched_1.12.2.jar:git-Paper-1620]
