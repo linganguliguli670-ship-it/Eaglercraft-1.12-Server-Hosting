@@ -1,0 +1,8 @@
+{
+  "name": "eaglercraft-preview",
+  "private": true,
+  "scripts": {
+    "dev": "node web-server.js",
+    "start": "node web-server.js"
+  }
+}
