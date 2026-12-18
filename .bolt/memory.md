@@ -2,29 +2,29 @@
 
 ## Product intent & audience
 
-- Self-hosted Minecraft server: Minecraft backend plus Eaglercraft web proxy so players join from a browser without installing the game.
-- Aimed at testing/play with an in-browser client (Eaglercraft 1.12.2); not hardened for public use.
+- Self-hosted Minecraft backend plus Eaglercraft web proxy; user's actual goal shifted: they don't need to join their own server — they want to play public Eaglercraft servers from the browser preview.
+- Personal/testing use; not hardened for public use.
 
 ## Brand personality & voice
 
-- Minimal landing page ("MC Server" title with a **Game** button); no broader branding yet.
+- Minimal landing page ("MC Server" title with a **Game** button); no broader branding.
 
 ## Visual design & UX direction
 
-- Web entry point: `bungee/web/index.html`, served by the Bungee/Eaglercraft proxy; single prominent **Game** button launching the client.
-- Server list preconfigured with one entry ("Potato Server") so players join directly from the in-game menu.
-- Landing page now serves only project-owned files.
+- Web entry point: `bungee/web/index.html` (Bungee/Eaglercraft proxy on 8081); single **Game** button launches the client.
+- In-game server list now contains public Eaglercraft servers (Asspixel Network, ArchMC, Zentic Network, CreaCraft), Asspixel first. Local "Potato Server" removed from the list.
 
 ## Decisions, constraints & rationale
 
-- Environment: OpenJDK 17 installed (Java not preinstalled). Background processes do not survive between sessions — servers must be relaunched each session.
-- Ports: backend on 25565; Eaglercraft proxy on 8081 (serves web client + game connections). Readiness checks: HTTP 200 on landing/game pages, resource pack downloads, "Done!" in backend log, and a websocket upgrade test on 8081.
-- Launch: `launch.sh` at project root starts both servers detached; each server must run from its own working directory (earlier `startup.sh` broke backend config loading; stray files cleaned).
-- Networking: client builds `wss://` from page address but proxy speaks plain websocket; server-side websocket upgrade now verified working. Remaining failure suspect is Bolt preview's secure-websocket forwarding.
+- Environment: OpenJDK 17; background processes don't survive sessions — relaunch servers each session.
+- Ports: backend 25565; Eaglercraft proxy 8081. Readiness checks: HTTP 200 on landing/game pages, "Done!" in backend log, websocket upgrade test on 8081.
+- Launch: `launch.sh` at project root starts both servers detached; each runs from its own working directory.
+- Server list points at third-party public servers whose addresses change often and uptime varies (Asspixel flaky); connections go directly browser→public server, so no server-side join setup needed.
 - Removed hidden third-party script `addmask.com/main.js` from `bungee/web/index.html` (unknown purpose; reliability/security risk).
-- Security: proxy runs `online_mode: false` (auth disabled) — acceptable for testing only; any future credentials belong in secure storage, never in code or memory.
+- Backend still runs (`online_mode: false`, auth disabled — testing only); any future credentials belong in secure storage, never in code or memory.
 
 ## Open questions & assumptions
 
-- Is Bolt's preview able to forward secure websockets reliably end-to-end for in-game joining? (Server side verified; awaiting user confirmation of actual join.)
-- Is `online_mode: false` acceptable long-term, or should authentication be enabled before wider sharing?
+- The earlier secure-websocket join failure is moot for public servers (browser connects directly); only relevant if the local server is re-added.
+- Should the local "Potato Server" ever be restored as an extra list entry alongside the public ones?
+- Public server addresses may need refreshing over time if they go offline.
