@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Server Console</title>
+<style>
+  body { background: #0d1117; color: #c9d1d9; font-family: 'Segoe UI', sans-serif; margin: 0; padding: 20px; }
+  h1 { color: #58a6ff; font-size: 1.3em; margin: 0 0 4px 0; }
+  .sub { color: #8b949e; font-size: 0.85em; margin-bottom: 12px; }
+  pre { background: #010409; border: 1px solid #30363d; border-radius: 6px; padding: 12px;
+        height: calc(100vh - 90px); overflow-y: auto; font-size: 12px; line-height: 1.45;
+        white-space: pre-wrap; word-break: break-word; }
+  .info { color: #c9d1d9; } .warn { color: #d29922; } .severe { color: #f85149; }
+  a.back { color: #58a6ff; text-decoration: none; }
+</style>
+</head>
+<body>
+  <h1>Server Console (read-only)</h1>
+  <div class="sub">Live Minecraft server log &middot; <a class="back" href="/">back to game</a></div>
+  <pre id="out">Loading...</pre>
+<script>
+  const out = document.getElementById('out');
+  const esc = s => s.replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;');
+  const cls = line => line.includes('SEVERE') || line.includes('ERROR') ? 'severe'
+      : line.includes('WARN') ? 'warn' : 'info';
+  async function tick() {
+    try {
+      const r = await fetch('/api/console');
+      const text = await r.text();
+      const lines = text.split('\n').slice(-400).map(l => `<span class="${cls(l)}">${esc(l)}</span>`);
+      const atBottom = out.scrollTop + out.clientHeight >= out.scrollHeight - 30;
+      out.innerHTML = lines.join('\n') || 'No output yet.';
+      if (atBottom) out.scrollTop = out.scrollHeight;
+    } catch (e) { out.textContent = 'Cannot reach console: ' + e; }
+  }
+  tick();
+  setInterval(tick, 3000);
+</script>
+</body>
+</html>

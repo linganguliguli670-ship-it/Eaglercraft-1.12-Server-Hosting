@@ -1,108 +1,108 @@
 Loading libraries, please wait...
-2026-12-27 05:43:05,673 main WARN Disabling terminal, you're running in an unsupported environment.
-[05:43:07 INFO]: Starting minecraft server version 1.12.2
-[05:43:07 INFO]: Loading properties
-[05:43:07 INFO]: Default game type: SURVIVAL
-[05:43:07 INFO]: This server is running Paper version git-Paper-1620 (MC: 1.12.2) (Implementing API version 1.12.2-R0.1-SNAPSHOT)
-[05:43:07 INFO]: Debug logging is disabled
-[05:43:07 INFO]: Server Ping Player Sample Count: 12
-[05:43:07 INFO]: Using 4 threads for Netty based IO
-[05:43:07 INFO]: Generating keypair
-[05:43:07 INFO]: Starting Minecraft server on *:25565
-[05:43:08 INFO]: Using epoll channel type
-[05:43:08 INFO]: Server permissions file permissions.yml is empty, ignoring it
-[05:43:08 WARN]: **** SERVER IS RUNNING IN OFFLINE/INSECURE MODE!
-[05:43:08 WARN]: The server will make no attempt to authenticate usernames. Beware.
-[05:43:08 WARN]: While this makes the game possible to play without internet access, it also opens up the ability for hackers to connect with any username they choose.
-[05:43:08 WARN]: To change this, set "online-mode" to "true" in the server.properties file.
-[05:43:08 INFO]: **** Beginning UUID conversion, this may take A LONG time ****
-[05:43:08 INFO]: Preparing level "world"
-[05:43:08 INFO]: -------- World Settings For [world] --------
-[05:43:08 INFO]: Cactus Growth Modifier: 100%
-[05:43:08 INFO]: Cane Growth Modifier: 100%
-[05:43:08 INFO]: Melon Growth Modifier: 100%
-[05:43:08 INFO]: Mushroom Growth Modifier: 100%
-[05:43:08 INFO]: Pumpkin Growth Modifier: 100%
-[05:43:08 INFO]: Sapling Growth Modifier: 100%
-[05:43:08 INFO]: Wheat Growth Modifier: 100%
-[05:43:08 INFO]: NetherWart Growth Modifier: 100%
-[05:43:08 INFO]: Vine Growth Modifier: 100%
-[05:43:08 INFO]: Cocoa Growth Modifier: 100%
-[05:43:08 INFO]: Mob Spawn Range: 4
-[05:43:08 INFO]: Entity Activation Range: An 32 / Mo 32 / Mi 16 / Tiv true
-[05:43:08 INFO]: Entity Tracking Range: Pl 48 / An 48 / Mo 48 / Mi 32 / Other 64
-[05:43:08 INFO]: Hopper Transfer: 8 Hopper Check: 1 Hopper Amount: 1
-[05:43:08 INFO]: Random Lighting Updates: false
-[05:43:08 INFO]: Structure Info Saving: true
-[05:43:08 INFO]: Custom Map Seeds:  Village: 10387312 Feature: 14357617 Monument: 10387313 Slime: 987234911
-[05:43:08 INFO]: Max TNT Explosions: 100
-[05:43:08 INFO]: Tile Max Tick Time: 50ms Entity max Tick Time: 50ms
-[05:43:08 INFO]: Item Despawn Rate: 6000
-[05:43:08 INFO]: Item Merge Radius: 2.5
-[05:43:08 INFO]: View Distance: 5
-[05:43:08 INFO]: Arrow Despawn Rate: 1200
-[05:43:08 INFO]: Allow Zombie Pigmen to spawn from portal blocks: true
-[05:43:08 INFO]: Experience Merge Radius: 3.0
-[05:43:08 INFO]: Zombie Aggressive Towards Villager: true
-[05:43:08 INFO]: Nerfing mobs spawned from spawners: false
-[05:43:08 INFO]: -------- World Settings For [world_nether] --------
-[05:43:08 INFO]: Cactus Growth Modifier: 100%
-[05:43:08 INFO]: Cane Growth Modifier: 100%
-[05:43:08 INFO]: Melon Growth Modifier: 100%
-[05:43:08 INFO]: Mushroom Growth Modifier: 100%
-[05:43:08 INFO]: Pumpkin Growth Modifier: 100%
-[05:43:08 INFO]: Sapling Growth Modifier: 100%
-[05:43:08 INFO]: Wheat Growth Modifier: 100%
-[05:43:08 INFO]: NetherWart Growth Modifier: 100%
-[05:43:08 INFO]: Vine Growth Modifier: 100%
-[05:43:08 INFO]: Cocoa Growth Modifier: 100%
-[05:43:08 INFO]: Mob Spawn Range: 4
-[05:43:08 INFO]: Entity Activation Range: An 32 / Mo 32 / Mi 16 / Tiv true
-[05:43:08 INFO]: Entity Tracking Range: Pl 48 / An 48 / Mo 48 / Mi 32 / Other 64
-[05:43:08 INFO]: Hopper Transfer: 8 Hopper Check: 1 Hopper Amount: 1
-[05:43:08 INFO]: Random Lighting Updates: false
-[05:43:08 INFO]: Structure Info Saving: true
-[05:43:08 INFO]: Custom Map Seeds:  Village: 10387312 Feature: 14357617 Monument: 10387313 Slime: 987234911
-[05:43:08 INFO]: Max TNT Explosions: 100
-[05:43:08 INFO]: Tile Max Tick Time: 50ms Entity max Tick Time: 50ms
-[05:43:08 INFO]: Item Despawn Rate: 6000
-[05:43:08 INFO]: Item Merge Radius: 2.5
-[05:43:08 INFO]: View Distance: 5
-[05:43:08 INFO]: Arrow Despawn Rate: 1200
-[05:43:08 INFO]: Allow Zombie Pigmen to spawn from portal blocks: true
-[05:43:08 INFO]: Experience Merge Radius: 3.0
-[05:43:08 INFO]: Zombie Aggressive Towards Villager: true
-[05:43:08 INFO]: Nerfing mobs spawned from spawners: false
-[05:43:08 INFO]: -------- World Settings For [world_the_end] --------
-[05:43:08 INFO]: Cactus Growth Modifier: 100%
-[05:43:08 INFO]: Cane Growth Modifier: 100%
-[05:43:08 INFO]: Melon Growth Modifier: 100%
-[05:43:08 INFO]: Mushroom Growth Modifier: 100%
-[05:43:08 INFO]: Pumpkin Growth Modifier: 100%
-[05:43:08 INFO]: Sapling Growth Modifier: 100%
-[05:43:08 INFO]: Wheat Growth Modifier: 100%
-[05:43:08 INFO]: NetherWart Growth Modifier: 100%
-[05:43:08 INFO]: Vine Growth Modifier: 100%
-[05:43:08 INFO]: Cocoa Growth Modifier: 100%
-[05:43:08 INFO]: Mob Spawn Range: 4
-[05:43:08 INFO]: Entity Activation Range: An 32 / Mo 32 / Mi 16 / Tiv true
-[05:43:08 INFO]: Entity Tracking Range: Pl 48 / An 48 / Mo 48 / Mi 32 / Other 64
-[05:43:08 INFO]: Hopper Transfer: 8 Hopper Check: 1 Hopper Amount: 1
-[05:43:08 INFO]: Random Lighting Updates: false
-[05:43:08 INFO]: Structure Info Saving: true
-[05:43:08 INFO]: Custom Map Seeds:  Village: 10387312 Feature: 14357617 Monument: 10387313 Slime: 987234911
-[05:43:08 INFO]: Max TNT Explosions: 100
-[05:43:08 INFO]: Tile Max Tick Time: 50ms Entity max Tick Time: 50ms
-[05:43:08 INFO]: Item Despawn Rate: 6000
-[05:43:08 INFO]: Item Merge Radius: 2.5
-[05:43:08 INFO]: View Distance: 5
-[05:43:08 INFO]: Arrow Despawn Rate: 1200
-[05:43:08 INFO]: Allow Zombie Pigmen to spawn from portal blocks: true
-[05:43:08 INFO]: Experience Merge Radius: 3.0
-[05:43:08 INFO]: Zombie Aggressive Towards Villager: true
-[05:43:08 INFO]: Nerfing mobs spawned from spawners: false
-[05:43:08 INFO]: Preparing start region for level 0 (Seed: -3155853137172557899)
-[05:43:09 INFO]: Preparing start region for level 1 (Seed: -3155853137172557899)
-[05:43:09 INFO]: Preparing start region for level 2 (Seed: -3155853137172557899)
-[05:43:09 INFO]: Done (1.736s)! For help, type "help" or "?"
-[05:43:09 INFO]: Timings Reset
+2026-12-27 05:48:47,919 main WARN Disabling terminal, you're running in an unsupported environment.
+[05:48:49 INFO]: Starting minecraft server version 1.12.2
+[05:48:49 INFO]: Loading properties
+[05:48:49 INFO]: Default game type: SURVIVAL
+[05:48:49 INFO]: This server is running Paper version git-Paper-1620 (MC: 1.12.2) (Implementing API version 1.12.2-R0.1-SNAPSHOT)
+[05:48:49 INFO]: Debug logging is disabled
+[05:48:49 INFO]: Server Ping Player Sample Count: 12
+[05:48:49 INFO]: Using 4 threads for Netty based IO
+[05:48:49 INFO]: Generating keypair
+[05:48:49 INFO]: Starting Minecraft server on *:25565
+[05:48:49 INFO]: Using epoll channel type
+[05:48:49 INFO]: Server permissions file permissions.yml is empty, ignoring it
+[05:48:49 WARN]: **** SERVER IS RUNNING IN OFFLINE/INSECURE MODE!
+[05:48:49 WARN]: The server will make no attempt to authenticate usernames. Beware.
+[05:48:49 WARN]: While this makes the game possible to play without internet access, it also opens up the ability for hackers to connect with any username they choose.
+[05:48:49 WARN]: To change this, set "online-mode" to "true" in the server.properties file.
+[05:48:49 INFO]: **** Beginning UUID conversion, this may take A LONG time ****
+[05:48:49 INFO]: Preparing level "world"
+[05:48:49 INFO]: -------- World Settings For [world] --------
+[05:48:49 INFO]: Cactus Growth Modifier: 100%
+[05:48:49 INFO]: Cane Growth Modifier: 100%
+[05:48:49 INFO]: Melon Growth Modifier: 100%
+[05:48:49 INFO]: Mushroom Growth Modifier: 100%
+[05:48:49 INFO]: Pumpkin Growth Modifier: 100%
+[05:48:49 INFO]: Sapling Growth Modifier: 100%
+[05:48:49 INFO]: Wheat Growth Modifier: 100%
+[05:48:49 INFO]: NetherWart Growth Modifier: 100%
+[05:48:49 INFO]: Vine Growth Modifier: 100%
+[05:48:49 INFO]: Cocoa Growth Modifier: 100%
+[05:48:49 INFO]: Mob Spawn Range: 4
+[05:48:49 INFO]: Entity Activation Range: An 32 / Mo 32 / Mi 16 / Tiv true
+[05:48:49 INFO]: Entity Tracking Range: Pl 48 / An 48 / Mo 48 / Mi 32 / Other 64
+[05:48:49 INFO]: Hopper Transfer: 8 Hopper Check: 1 Hopper Amount: 1
+[05:48:49 INFO]: Random Lighting Updates: false
+[05:48:49 INFO]: Structure Info Saving: true
+[05:48:49 INFO]: Custom Map Seeds:  Village: 10387312 Feature: 14357617 Monument: 10387313 Slime: 987234911
+[05:48:49 INFO]: Max TNT Explosions: 100
+[05:48:49 INFO]: Tile Max Tick Time: 50ms Entity max Tick Time: 50ms
+[05:48:49 INFO]: Item Despawn Rate: 6000
+[05:48:49 INFO]: Item Merge Radius: 2.5
+[05:48:49 INFO]: View Distance: 5
+[05:48:49 INFO]: Arrow Despawn Rate: 1200
+[05:48:49 INFO]: Allow Zombie Pigmen to spawn from portal blocks: true
+[05:48:49 INFO]: Experience Merge Radius: 3.0
+[05:48:49 INFO]: Zombie Aggressive Towards Villager: true
+[05:48:49 INFO]: Nerfing mobs spawned from spawners: false
+[05:48:50 INFO]: -------- World Settings For [world_nether] --------
+[05:48:50 INFO]: Cactus Growth Modifier: 100%
+[05:48:50 INFO]: Cane Growth Modifier: 100%
+[05:48:50 INFO]: Melon Growth Modifier: 100%
+[05:48:50 INFO]: Mushroom Growth Modifier: 100%
+[05:48:50 INFO]: Pumpkin Growth Modifier: 100%
+[05:48:50 INFO]: Sapling Growth Modifier: 100%
+[05:48:50 INFO]: Wheat Growth Modifier: 100%
+[05:48:50 INFO]: NetherWart Growth Modifier: 100%
+[05:48:50 INFO]: Vine Growth Modifier: 100%
+[05:48:50 INFO]: Cocoa Growth Modifier: 100%
+[05:48:50 INFO]: Mob Spawn Range: 4
+[05:48:50 INFO]: Entity Activation Range: An 32 / Mo 32 / Mi 16 / Tiv true
+[05:48:50 INFO]: Entity Tracking Range: Pl 48 / An 48 / Mo 48 / Mi 32 / Other 64
+[05:48:50 INFO]: Hopper Transfer: 8 Hopper Check: 1 Hopper Amount: 1
+[05:48:50 INFO]: Random Lighting Updates: false
+[05:48:50 INFO]: Structure Info Saving: true
+[05:48:50 INFO]: Custom Map Seeds:  Village: 10387312 Feature: 14357617 Monument: 10387313 Slime: 987234911
+[05:48:50 INFO]: Max TNT Explosions: 100
+[05:48:50 INFO]: Tile Max Tick Time: 50ms Entity max Tick Time: 50ms
+[05:48:50 INFO]: Item Despawn Rate: 6000
+[05:48:50 INFO]: Item Merge Radius: 2.5
+[05:48:50 INFO]: View Distance: 5
+[05:48:50 INFO]: Arrow Despawn Rate: 1200
+[05:48:50 INFO]: Allow Zombie Pigmen to spawn from portal blocks: true
+[05:48:50 INFO]: Experience Merge Radius: 3.0
+[05:48:50 INFO]: Zombie Aggressive Towards Villager: true
+[05:48:50 INFO]: Nerfing mobs spawned from spawners: false
+[05:48:50 INFO]: -------- World Settings For [world_the_end] --------
+[05:48:50 INFO]: Cactus Growth Modifier: 100%
+[05:48:50 INFO]: Cane Growth Modifier: 100%
+[05:48:50 INFO]: Melon Growth Modifier: 100%
+[05:48:50 INFO]: Mushroom Growth Modifier: 100%
+[05:48:50 INFO]: Pumpkin Growth Modifier: 100%
+[05:48:50 INFO]: Sapling Growth Modifier: 100%
+[05:48:50 INFO]: Wheat Growth Modifier: 100%
+[05:48:50 INFO]: NetherWart Growth Modifier: 100%
+[05:48:50 INFO]: Vine Growth Modifier: 100%
+[05:48:50 INFO]: Cocoa Growth Modifier: 100%
+[05:48:50 INFO]: Mob Spawn Range: 4
+[05:48:50 INFO]: Entity Activation Range: An 32 / Mo 32 / Mi 16 / Tiv true
+[05:48:50 INFO]: Entity Tracking Range: Pl 48 / An 48 / Mo 48 / Mi 32 / Other 64
+[05:48:50 INFO]: Hopper Transfer: 8 Hopper Check: 1 Hopper Amount: 1
+[05:48:50 INFO]: Random Lighting Updates: false
+[05:48:50 INFO]: Structure Info Saving: true
+[05:48:50 INFO]: Custom Map Seeds:  Village: 10387312 Feature: 14357617 Monument: 10387313 Slime: 987234911
+[05:48:50 INFO]: Max TNT Explosions: 100
+[05:48:50 INFO]: Tile Max Tick Time: 50ms Entity max Tick Time: 50ms
+[05:48:50 INFO]: Item Despawn Rate: 6000
+[05:48:50 INFO]: Item Merge Radius: 2.5
+[05:48:50 INFO]: View Distance: 5
+[05:48:50 INFO]: Arrow Despawn Rate: 1200
+[05:48:50 INFO]: Allow Zombie Pigmen to spawn from portal blocks: true
+[05:48:50 INFO]: Experience Merge Radius: 3.0
+[05:48:50 INFO]: Zombie Aggressive Towards Villager: true
+[05:48:50 INFO]: Nerfing mobs spawned from spawners: false
+[05:48:50 INFO]: Preparing start region for level 0 (Seed: -3155853137172557899)
+[05:48:51 INFO]: Preparing start region for level 1 (Seed: -3155853137172557899)
+[05:48:51 INFO]: Preparing start region for level 2 (Seed: -3155853137172557899)
+[05:48:51 INFO]: Done (1.684s)! For help, type "help" or "?"
+[05:48:51 INFO]: Timings Reset

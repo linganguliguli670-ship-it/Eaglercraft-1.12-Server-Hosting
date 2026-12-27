@@ -1,0 +1,12 @@
+name: AuthPlugin
+main: com.example.mcserver.AuthPlugin
+version: 1.0.0
+api-version: 1.12
+description: Login system with lobby hub and creative portal
+commands:
+  register:
+    description: Register with a password
+    usage: /register <password> <confirm password>
+  login:
+    description: Log in with your password
+    usage: /login <password>
